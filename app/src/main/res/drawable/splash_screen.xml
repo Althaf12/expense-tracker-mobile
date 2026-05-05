@@ -1,3 +1,9 @@
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item android:drawable="@android:color/white"/>
+    <item>
+        <bitmap
+            android:src="@drawable/expense_tracker_1"
+            android:gravity="center"
+            android:dither="true"/>
+    </item>
 </layer-list>
